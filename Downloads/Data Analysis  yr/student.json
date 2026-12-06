@@ -1,0 +1,19 @@
+[
+     {
+          "name": "rasiga",
+          "marks": 90,
+          "clg": "IITM",
+          "subjects": [
+               "datascience",
+               "data analysis"
+          ]
+     },
+     {
+          "name": "sabari",
+          "marks": 79,
+          "clg": "Mgr",
+          "subjects": [
+               "compuer apllications"
+          ]
+     }
+]
