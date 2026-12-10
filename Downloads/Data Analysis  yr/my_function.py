@@ -1,4 +1,3 @@
-
 def calculate_average(marks):
     total = sum(marks)
     count = len(marks)
@@ -8,3 +7,4 @@ def calculate_average(marks):
 
 def find_topper(marks):
     return max(marks)
+# learnt about black
