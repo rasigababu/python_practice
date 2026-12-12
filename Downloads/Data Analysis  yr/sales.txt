@@ -1,0 +1,5 @@
+Laptop sales: 50000
+Mouse sales: 5000
+Keyboard sales: 8000
+Laptop sales: 60000
+Mouse sales: 3000
