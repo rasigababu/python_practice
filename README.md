@@ -1,26 +1,41 @@
-# Python for Data Analysis Learning Journey 
+# Python Practice
 
-A hands-on journey to learning Python for Data Analytics and Data Science through daily practice and practical exercises.
+Welcome to my Python practice repository. I use it to learn Python step by step, practice a little every day, and keep a record of my progress. Everything here is hands-on practice written in Jupyter notebooks.
 
-**Tools:** Python | VS Code | Jupyter Notebook
+## Progress Log
 
-## Learning Progress
+### Week 1: Python Fundamentals
 
-### Week 1 – Python Basics
-- Variables, data types and operators
-- Strings and conditional statements
-- Loops and problem-solving
+**Basics**
+- Data types, variables and operators
+- Type conversion
+- Input and output
+- Strings and string methods
+- Conditionals and boolean logic
+- Loops, `range` and nested loops
 
-### Week 2 – Data Structures, Functions & Files
-- Lists, tuples, dictionaries and sets
-- Comprehensions, lambda, map and filter
-- Functions and exception handling
-- File handling (TXT, CSV, JSON)
+**Data Structures**
+- Lists and tuples: indexing, slicing, methods and mutability
+- Dictionaries and sets
+- Counting and grouping patterns
+- List, dict and set comprehensions
+- Sorting with key functions
 
-### Week 3 – OOP & Clean Code
-- Classes, objects and inheritance
-- Dunder methods and dataclasses
-- PEP 8 and naming conventions
-- Modular design, docstrings and type hints
+**Functions**
+- Arguments, `*args` and `**kwargs`
+- Return values
+- Scope
+- Lambda functions
+- `map` and `filter`
 
-**Approach:** Learn concepts practically, solve coding exercises and build small projects to strengthen Python fundamentals.
+## Repository Structure
+
+- `python_basics.ipynb`: notebook with all Week 1 practice
+
+## Tools
+
+Python 3.13, Jupyter Notebook, VS Code, Git and GitHub
+
+## What's Next
+
+- Week 2: coming soon
