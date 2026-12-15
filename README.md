@@ -4,9 +4,8 @@ Welcome to my Python practice repository. I use it to learn Python step by step,
 
 ## Progress Log
 
-### Week 1: Python Fundamentals
+### Week 1: Fundamentals
 
-**Basics**
 - Data types, variables and operators
 - Type conversion
 - Input and output
