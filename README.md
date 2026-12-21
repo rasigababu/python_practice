@@ -1,40 +1,41 @@
-# Python Practice
+# Data Analyst to Data Scientist: My Learning Journey
 
-Welcome to my Python practice repository. I use it to learn Python step by step, practice a little every day, and keep a record of my progress. Everything here is hands-on practice written in Jupyter notebooks.
+I'm following a 12-month (52-week) roadmap. This repository tracks what I learn and practise.
 
-## Progress Log
+**Currently on:** Month 2, Week 5 (NumPy Essentials)
 
-### Week 1: Fundamentals
+## Repository structure
 
-- Data types, variables and operators
-- Type conversion
-- Input and output
-- Strings and string methods
-- Conditionals and boolean logic
-- Loops, `range` and nested loops
+| Folder | Contents |
+|---|---|
+| [`python_git_practice/`](python_git_practice/) | Month 1: Python and Git practice |
+| [`numpy_practice/`](numpy_practice/) | Month 2: NumPy notebooks |
 
-**Data Structures**
-- Lists and tuples: indexing, slicing, methods and mutability
-- Dictionaries and sets
-- Counting and grouping patterns
-- List, dict and set comprehensions
-- Sorting with key functions
+## Month 1: Python and Git ✅
 
-**Functions**
-- Arguments, `*args` and `**kwargs`
-- Return values
-- Scope
-- Lambda functions
-- `map` and `filter`
+- Python basics: data types, strings, conditionals and loops
+- Data structures, functions, file handling and exceptions
+- OOP, clean code, debugging, logging and pytest
+- Git and GitHub: commits, branches and pull requests
 
-## Repository Structure
+## Month 2: NumPy and pandas 🔄
 
-- `python_basics.ipynb`: notebook with all Week practice
+### Week 5: NumPy Essentials
+
+- [x] Arrays, dtypes, shapes and array creation
+- [ ] Indexing, slicing, boolean masks and fancy indexing
+- [ ] Vectorisation, broadcasting and ufuncs
+- [ ] Aggregations, sorting, reshaping, stacking and linear algebra
+- [ ] Random sampling and simulations
+- [ ] Practice: statistics with NumPy and coin-flip simulation
+- [ ] Sunday checkpoint test (pass mark: 70%)
+
+### Coming next
+
+- [ ] Week 6: pandas loading, selecting and exploring
+- [ ] Week 7: pandas data cleaning
+- [ ] Week 8: aggregation, joins, reshaping and Month 2 project
 
 ## Tools
 
-Python 3.13, Jupyter Notebook, VS Code, Git and GitHub
-
-## What's Next
-
-- Week 2: coming soon
+Python, Jupyter Notebook, NumPy, VS Code, Git and GitHub
