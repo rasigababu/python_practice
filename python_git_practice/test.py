@@ -1,0 +1,1 @@
+print("hello,rasi, congracts on getting placed in NIQ")
